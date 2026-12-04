@@ -45,7 +45,13 @@ details{border-bottom:1px solid #3a2c22;padding:16px 0}summary{cursor:pointer;fo
 .sr p{font-family:-apple-system,"Segoe UI",sans-serif;color:#d9c5a8}
 .sr .btn{margin:6px 8px 6px 0}
 .foot{text-align:center;padding:30px 20px;font-family:-apple-system,"Segoe UI",sans-serif;font-size:12px;color:#8b7561}
-</style></head><body>
+</style><style id="fsx">.fs-banner{position:relative;overflow:hidden;margin:12px;border-radius:26px;box-shadow:0 10px 30px rgba(0,0,0,.25);background-size:220% 100%;animation:fsg 9s ease-in-out infinite alternate,fsf 4s ease-in-out infinite;transition:transform .2s,box-shadow .2s}
+.fs-banner:hover{transform:translateY(-2px) scale(1.01);box-shadow:0 14px 36px rgba(0,0,0,.32)}
+.fs-banner::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);transform:skewX(-20deg);animation:fss 6s ease-in-out infinite}
+@keyframes fsg{from{background-position:0 0}to{background-position:100% 0}}
+@keyframes fsf{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes fss{0%,55%{left:-60%}100%{left:130%}}
+@media(prefers-reduced-motion:reduce){.fs-banner,.fs-banner::after{animation:none}}</style></head><body>
 <a class="fs-banner" href="https://www.spaceship.com/domain-search/?query=neatroot.com"><b>This domain is for sale</b><span>NeatRoot.com &middot; $800 &middot; Tap to buy</span></a>
 <div class="bar"><b>NeatRoot</b><span>Concept page</span></div>
 <section class="hero" id="top"><div><span class="tag">An idea for this domain</span><h1>Care for the <em>garden</em>. Care for the home.</h1></div>
